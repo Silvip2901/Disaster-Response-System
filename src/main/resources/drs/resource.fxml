@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.ResourceController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  RESOURCE REQUESTS AND ALLOCATION" styleClass="panel-header"/>
+
+    <TableView fx:id="resourceTable" VBox.vgrow="ALWAYS" styleClass="dark-table">
+        <columns>
+            <TableColumn fx:id="colRequestId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colReportId" text="Report" prefWidth="90"/>
+            <TableColumn fx:id="colResourceType" text="Resource" prefWidth="180"/>
+            <TableColumn fx:id="colQuantity" text="Quantity" prefWidth="90"/>
+            <TableColumn fx:id="colRequestStatus" text="Status" prefWidth="110"/>
+            <TableColumn fx:id="colRequestedBy" text="Requested By" prefWidth="120"/>
+            <TableColumn fx:id="colRequestedAt" text="Requested At" prefWidth="150"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="resourceMessageLabel" text="" styleClass="form-label"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Approve" styleClass="btn-secondary" onAction="#handleApprove"/>
+        <Button text="Mark Delivered" styleClass="btn-secondary" onAction="#handleDeliver"/>
+        <Button text="Reject" styleClass="btn-secondary" onAction="#handleReject"/>
+    </HBox>
+
+    <Separator/>
+
+    <Label text="New Resource Request" styleClass="panel-header"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Report:" styleClass="form-label"/>
+        <ComboBox fx:id="reportCombo" prefWidth="220"/>
+        <Label text="Resource:" styleClass="form-label"/>
+        <ComboBox fx:id="resourceTypeCombo" prefWidth="180"/>
+        <Label text="Quantity:" styleClass="form-label"/>
+        <Spinner fx:id="quantitySpinner" prefWidth="100"/>
+        <Button text="Request" styleClass="btn-primary" onAction="#handleRequest"/>
+    </HBox>
+</VBox>

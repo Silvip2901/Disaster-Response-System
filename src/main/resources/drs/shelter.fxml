@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.ShelterController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  EVACUATION SHELTERS" styleClass="panel-header"/>
+
+    <TableView fx:id="shelterTable" VBox.vgrow="ALWAYS" styleClass="dark-table">
+        <columns>
+            <TableColumn fx:id="colShelterId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colShelterName" text="Shelter Name" prefWidth="220"/>
+            <TableColumn fx:id="colShelterCity" text="City" prefWidth="130"/>
+            <TableColumn fx:id="colCapacity" text="Capacity" prefWidth="90"/>
+            <TableColumn fx:id="colOccupancy" text="Occupancy" prefWidth="100"/>
+            <TableColumn fx:id="colAvailableSpace" text="Available" prefWidth="90"/>
+            <TableColumn fx:id="colShelterStatus" text="Status" prefWidth="90"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="shelterMessageLabel" text="" styleClass="form-label"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Occupancy:" styleClass="form-label"/>
+        <Spinner fx:id="occupancySpinner" prefWidth="110"/>
+        <Button text="Update Occupancy" styleClass="btn-secondary" onAction="#handleUpdateOccupancy"/>
+        <Button text="Close Shelter" styleClass="btn-secondary" onAction="#handleCloseShelter"/>
+        <Button text="Reopen Shelter" styleClass="btn-secondary" onAction="#handleReopenShelter"/>
+    </HBox>
+
+    <Separator/>
+
+    <Label text="Register New Shelter" styleClass="panel-header"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Name*:" styleClass="form-label"/>
+        <TextField fx:id="nameField" prefWidth="180"/>
+        <Label text="Address:" styleClass="form-label"/>
+        <TextField fx:id="addressField" prefWidth="160"/>
+        <Label text="City*:" styleClass="form-label"/>
+        <TextField fx:id="cityField" prefWidth="120"/>
+        <Label text="Capacity*:" styleClass="form-label"/>
+        <Spinner fx:id="capacitySpinner" prefWidth="100"/>
+        <Button text="Add Shelter" styleClass="btn-primary" onAction="#handleAddShelter"/>
+    </HBox>
+</VBox>
