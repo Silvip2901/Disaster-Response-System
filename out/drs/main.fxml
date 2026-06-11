@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane styleClass="app-root"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="drs.controller.MainController">
+
+    <!-- Top Bar -->
+    <top>
+        <HBox styleClass="top-bar" alignment="CENTER_LEFT" spacing="15">
+            <padding><Insets top="10" right="15" bottom="10" left="15"/></padding>
+            <Label text="DRS-Enhanced - Disaster Response System" styleClass="app-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="userInfoLabel" text="" styleClass="user-info"/>
+            <Button text="Logout" styleClass="btn-secondary" onAction="#handleLogout"/>
+        </HBox>
+    </top>
+
+    <!-- Tabbed Pane -->
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE" styleClass="main-tabs">
+            <Tab fx:id="dashboardTab" text="  Dashboard  "/>
+            <Tab fx:id="reportTab" text="  Report Disaster  "/>
+            <Tab fx:id="manageTab" text="  Manage Reports  "/>
+            <Tab fx:id="departmentTab" text="  Departments  "/>
+            <Tab fx:id="shelterTab" text="  Shelters  "/>
+            <Tab fx:id="resourceTab" text="  Resources  "/>
+            <Tab fx:id="auditTab" text="  Audit Log  "/>
+        </TabPane>
+    </center>
+</BorderPane>

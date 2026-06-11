@@ -1,0 +1,357 @@
+/* ============================================================
+   DRS - Disaster Response System Stylesheet
+   Dark theme with slate/navy palette and red accents
+   ============================================================ */
+
+/* --- Root and Backgrounds --- */
+.login-root {
+    -fx-background-color: #1e293b;
+}
+
+.app-root {
+    -fx-background-color: #0f172a;
+}
+
+.panel-root {
+    -fx-background-color: #0f172a;
+}
+
+/* --- Login Screen --- */
+.login-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f87171;
+}
+
+.login-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #94a3b8;
+}
+
+/* --- Top Bar --- */
+.top-bar {
+    -fx-background-color: #1e293b;
+}
+
+.app-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f87171;
+}
+
+.user-info {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+}
+
+/* --- Panel Headers --- */
+.panel-header {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: #1e293b;
+    -fx-padding: 10;
+}
+
+.panel-header-red {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f87171;
+    -fx-background-color: #1e293b;
+    -fx-padding: 10;
+}
+
+/* --- Section Labels --- */
+.section-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #60a5fa;
+    -fx-padding: 10 0 5 0;
+}
+
+/* --- Form Elements --- */
+.form-label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+.form-checkbox {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+/* --- Stat Cards --- */
+.stat-card {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-border-width: 2;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 15;
+    -fx-min-width: 150;
+}
+
+.stat-title {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 12px;
+}
+
+.stat-value-blue {
+    -fx-text-fill: #3b82f6;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.stat-value-amber {
+    -fx-text-fill: #f59e0b;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.stat-value-red {
+    -fx-text-fill: #ef4444;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.stat-value-green {
+    -fx-text-fill: #10b981;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+/* --- Buttons --- */
+.btn-danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.btn-primary {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #2563eb;
+}
+
+.btn-secondary {
+    -fx-background-color: #475569;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #334155;
+}
+
+.btn-green {
+    -fx-background-color: #10b981;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-green:hover {
+    -fx-background-color: #059669;
+}
+
+.btn-purple {
+    -fx-background-color: #8b5cf6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-purple:hover {
+    -fx-background-color: #7c3aed;
+}
+
+.btn-amber {
+    -fx-background-color: #f59e0b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btn-amber:hover {
+    -fx-background-color: #d97706;
+}
+
+/* --- Message / Hint Labels --- */
+.message-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.hint-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+}
+
+/* --- Tables --- */
+.dark-table {
+    -fx-background-color: #1e293b;
+}
+
+.dark-table .table-row-cell {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: white;
+}
+
+.dark-table .table-row-cell:selected {
+    -fx-background-color: #3b82f6;
+}
+
+.dark-table .table-row-cell:odd {
+    -fx-background-color: #1e293b;
+}
+
+.dark-table .table-row-cell:even {
+    -fx-background-color: #0f172a;
+}
+
+.dark-table .column-header {
+    -fx-background-color: #334155;
+}
+
+.dark-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.dark-table .table-cell {
+    -fx-text-fill: white;
+    -fx-alignment: CENTER;
+}
+
+/* --- Details Area --- */
+.details-area {
+    -fx-control-inner-background: #0f172a;
+    -fx-text-fill: white;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 12px;
+}
+
+/* --- Action Panel --- */
+.action-panel {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+/* --- Audit Log List --- */
+.audit-list {
+    -fx-background-color: #0f172a;
+    -fx-control-inner-background: #0f172a;
+}
+
+.audit-list .list-cell {
+    -fx-text-fill: #e2e8f0;
+    -fx-background-color: #0f172a;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 12px;
+}
+
+.audit-list .list-cell:odd {
+    -fx-background-color: #1e293b;
+}
+
+.audit-list .list-cell:selected {
+    -fx-background-color: #334155;
+}
+
+/* --- Tab Pane --- */
+.main-tabs .tab-header-background {
+    -fx-background-color: #1e293b;
+}
+
+.main-tabs .tab {
+    -fx-background-color: #334155;
+}
+
+.main-tabs .tab:selected {
+    -fx-background-color: #3b82f6;
+}
+
+.main-tabs .tab .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* --- Charts --- */
+.chart-plot-background {
+    -fx-background-color: #1e293b;
+}
+
+.chart-title {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.chart-legend {
+    -fx-background-color: #1e293b;
+}
+
+.axis-label {
+    -fx-text-fill: #94a3b8;
+}
+
+.axis-tick-mark {
+    -fx-stroke: #475569;
+}
+
+.axis-minor-tick-mark {
+    -fx-stroke: #334155;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #334155;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #334155;
+}
+
+/* --- Scroll Pane --- */
+.scroll-pane {
+    -fx-background-color: #0f172a;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #0f172a;
+}
+
+/* --- Split Pane --- */
+.split-pane {
+    -fx-background-color: #0f172a;
+}
+
+.split-pane-divider {
+    -fx-background-color: #334155;
+}

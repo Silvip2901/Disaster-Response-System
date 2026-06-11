@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.DepartmentController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  DEPARTMENT COORDINATION" styleClass="panel-header"/>
+
+    <TableView fx:id="departmentTable" VBox.vgrow="ALWAYS" styleClass="dark-table">
+        <columns>
+            <TableColumn fx:id="colDeptName" text="Department" prefWidth="220"/>
+            <TableColumn fx:id="colContact" text="Contact Person" prefWidth="150"/>
+            <TableColumn fx:id="colPhone" text="Phone" prefWidth="120"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="170"/>
+            <TableColumn fx:id="colAssignments" text="Active Assignments" prefWidth="140"/>
+            <TableColumn fx:id="colAvailable" text="Available" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <Label text="Departments are automatically recommended based on disaster type and can be manually coordinated from Manage Reports."
+           styleClass="hint-label"/>
+</VBox>

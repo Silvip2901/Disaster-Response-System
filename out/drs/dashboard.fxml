@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.DashboardController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  DASHBOARD - System Overview" styleClass="panel-header"/>
+
+    <!-- Stat Cards -->
+    <HBox spacing="10" alignment="CENTER">
+        <VBox styleClass="stat-card" alignment="CENTER" spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Total Reports" styleClass="stat-title"/>
+            <Label fx:id="totalLabel" text="0" styleClass="stat-value-blue"/>
+        </VBox>
+        <VBox styleClass="stat-card" alignment="CENTER" spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Active" styleClass="stat-title"/>
+            <Label fx:id="activeLabel" text="0" styleClass="stat-value-amber"/>
+        </VBox>
+        <VBox styleClass="stat-card" alignment="CENTER" spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Critical" styleClass="stat-title"/>
+            <Label fx:id="criticalLabel" text="0" styleClass="stat-value-red"/>
+        </VBox>
+        <VBox styleClass="stat-card" alignment="CENTER" spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Response Teams" styleClass="stat-title"/>
+            <Label fx:id="teamsLabel" text="0" styleClass="stat-value-green"/>
+        </VBox>
+    </HBox>
+
+    <!-- Charts (Creative Feature 1) -->
+    <HBox spacing="10" VBox.vgrow="SOMETIMES">
+        <PieChart fx:id="disasterPieChart" prefHeight="250" HBox.hgrow="ALWAYS"/>
+        <BarChart fx:id="severityBarChart" prefHeight="250" HBox.hgrow="ALWAYS">
+            <xAxis><CategoryAxis label="Severity"/></xAxis>
+            <yAxis><NumberAxis label="Count"/></yAxis>
+        </BarChart>
+    </HBox>
+
+    <!-- Recent Reports Table -->
+    <TableView fx:id="recentTable" VBox.vgrow="ALWAYS" styleClass="dark-table">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colType" text="Type" prefWidth="130"/>
+            <TableColumn fx:id="colSeverity" text="Severity" prefWidth="100"/>
+            <TableColumn fx:id="colCity" text="Location" prefWidth="130"/>
+            <TableColumn fx:id="colStatus" text="Status" prefWidth="150"/>
+            <TableColumn fx:id="colPriority" text="Priority" prefWidth="80"/>
+        </columns>
+    </TableView>
+</VBox>

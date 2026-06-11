@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane fitToWidth="true" styleClass="panel-root"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="drs.controller.ReportDisasterController">
+
+    <VBox spacing="10">
+        <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+        <Label text="  REPORT A DISASTER" styleClass="panel-header-red"/>
+
+        <!-- Reporter Information -->
+        <Label text="— REPORTER INFORMATION —" styleClass="section-label"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Full Name *:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="nameField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label text="Phone:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="phoneField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label text="Email:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="emailField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        </GridPane>
+
+        <!-- Disaster Details -->
+        <Label text="— DISASTER DETAILS —" styleClass="section-label"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Disaster Type *:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <ComboBox fx:id="typeCombo" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label text="Severity *:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <ComboBox fx:id="severityCombo" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label text="Description *:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextArea fx:id="descriptionArea" prefRowCount="4" prefWidth="300" wrapText="true"
+                      GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        </GridPane>
+
+        <!-- Location -->
+        <Label text="— LOCATION —" styleClass="section-label"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Address:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="addressField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label text="City *:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="cityField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label text="State:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="stateField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <Label text="ZIP Code:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <TextField fx:id="zipField" prefWidth="300" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        </GridPane>
+
+        <!-- Impact Assessment -->
+        <Label text="— IMPACT ASSESSMENT —" styleClass="section-label"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Estimated Affected:" styleClass="form-label"
+                   GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <Spinner fx:id="affectedSpinner" prefWidth="300"
+                     GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <CheckBox fx:id="injuriesCheck" text="Injuries / Casualties Reported"
+                      styleClass="form-checkbox" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <CheckBox fx:id="infraCheck" text="Infrastructure Damage Reported"
+                      styleClass="form-checkbox" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        </GridPane>
+
+        <!-- Buttons -->
+        <HBox spacing="15" alignment="CENTER">
+            <padding><Insets top="15"/></padding>
+            <Button text="SUBMIT REPORT" styleClass="btn-danger" onAction="#handleSubmit"
+                    prefWidth="180" prefHeight="38"/>
+            <Button text="CLEAR FORM" styleClass="btn-secondary" onAction="#handleClear"
+                    prefWidth="180" prefHeight="38"/>
+        </HBox>
+
+        <Label fx:id="statusLabel" text=" " styleClass="message-label" alignment="CENTER"
+               maxWidth="Infinity"/>
+    </VBox>
+</ScrollPane>

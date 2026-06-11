@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.ManageReportsController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  MANAGE REPORTS" styleClass="panel-header"/>
+
+    <!-- Filter Buttons -->
+    <HBox spacing="10">
+        <Button text="All Reports" styleClass="btn-primary" onAction="#handleShowAll"/>
+        <Button text="Critical Only" styleClass="btn-danger" onAction="#handleShowCritical"/>
+        <Button text="Active Only" styleClass="btn-amber" onAction="#handleShowActive"/>
+    </HBox>
+
+    <!-- Split: Table on top, Details on bottom -->
+    <SplitPane orientation="VERTICAL" dividerPositions="0.45" VBox.vgrow="ALWAYS">
+
+        <!-- Report Table -->
+        <TableView fx:id="reportTable" styleClass="dark-table">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="75"/>
+                <TableColumn fx:id="colType" text="Type" prefWidth="110"/>
+                <TableColumn fx:id="colSeverity" text="Severity" prefWidth="85"/>
+                <TableColumn fx:id="colCity" text="City" prefWidth="110"/>
+                <TableColumn fx:id="colStatus" text="Status" prefWidth="140"/>
+                <TableColumn fx:id="colReporter" text="Reporter" prefWidth="120"/>
+                <TableColumn fx:id="colDate" text="Date" prefWidth="150"/>
+                <TableColumn fx:id="colPriority" text="Priority" prefWidth="70"/>
+            </columns>
+        </TableView>
+
+        <!-- Details + Actions -->
+        <HBox spacing="10">
+            <!-- Details Area -->
+            <TextArea fx:id="detailsArea" editable="false" wrapText="true"
+                      styleClass="details-area" HBox.hgrow="ALWAYS"/>
+
+            <!-- Action Panel -->
+            <VBox spacing="10" prefWidth="280" styleClass="action-panel">
+                <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+                <Label fx:id="selectedLabel" text="Select a report to view details"
+                       styleClass="section-label"/>
+
+                <Label text="Update Status:" styleClass="form-label"/>
+                <ComboBox fx:id="statusCombo" maxWidth="Infinity"/>
+
+                <Label text="Update Severity:" styleClass="form-label"/>
+                <ComboBox fx:id="severityCombo" maxWidth="Infinity"/>
+
+                <Label text="Assessment Notes:" styleClass="form-label"/>
+                <TextArea fx:id="assessmentArea" prefRowCount="3" wrapText="true"/>
+
+                <Button text="Save Assessment" styleClass="btn-green" onAction="#handleSaveAssessment"
+                        maxWidth="Infinity" prefHeight="35"/>
+                <Button text="Coordinate Departments" styleClass="btn-purple"
+                        onAction="#handleCoordinateDepartments" maxWidth="Infinity" prefHeight="35"/>
+            </VBox>
+        </HBox>
+    </SplitPane>
+</VBox>

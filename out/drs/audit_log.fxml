@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" styleClass="panel-root"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="drs.controller.AuditLogController">
+
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="  AUDIT LOG - Activity Trail" styleClass="panel-header"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Filter by Category:" styleClass="form-label"/>
+        <ComboBox fx:id="filterCombo" prefWidth="200"/>
+        <Button text="Apply Filter" styleClass="btn-primary" onAction="#handleFilter"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Clear Log" styleClass="btn-danger" onAction="#handleClearLog"/>
+    </HBox>
+
+    <ListView fx:id="auditListView" VBox.vgrow="ALWAYS" styleClass="audit-list"/>
+
+    <Label text="All system actions are recorded with timestamps, user identity, and action category for accountability and traceability."
+           styleClass="hint-label"/>
+</VBox>
